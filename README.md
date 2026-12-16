@@ -1,15 +1,25 @@
 # Simulacro de examen · Inglés Profesional (GS)
-Abre `index.html` con doble clic (no necesita servidor ni instalación). Mismo estilo que el simulacro CIE-10-ES.
+Abre `index.html` con doble clic (sin servidor ni instalación).
 
-## Modos
-- **Examen completo (90 min)**: 30 preguntas de test (2 por tema, en el orden de los 14 temas) + 10 palabras + texto True/False (6 frases) + 3 frases de writing. Modelos **A** y **B** fijos y distintos, o **aleatorio**.
-- **Solo Parte 1** / **Solo Parte 2**, **Muestra oficial** (la del profesor), **Práctica por temas** (corrección al momento) y **Más falladas**.
+## Fuentes (nada inventado)
+- **Guía de estudio** (.docx): 70 preguntas, traducciones del vocabulario, 5 textos con sus frases True/False, 18 frases modelo de writing, verbos irregulares.
+- **Appendix Health and Healthcare · English 2** (PDF): las definiciones del vocabulario son las de este glosario, palabra por palabra (la guía las traía resumidas).
+- **Zip de preparación**: muestra oficial (26 preguntas, 4 palabras, «A Healthy Lifestyle», 3 frases), textos oficiales CF24, reparto de puntos y hoja de respuestas.
+Las 70 preguntas de la guía coinciden con el banco oficial del PDF (enunciados, opciones y claves).
+Las explicaciones de cada respuesta son de este simulacro, derivadas de las reglas de la guía.
 
-## Puntuación (la del examen real)
-Test 6 puntos: +0,20 acierto, −0,05 fallo, 0 en blanco. Preguntas cortas 4 puntos, sin penalización.
-El reparto de esos 4 puntos no está publicado; aquí: vocabulario 1, lectura 1, writing 2 (editable en `pesos`, `data/ingles.js`).
-El writing se autocorrige: la app comprueba longitud (5-10), mayúscula, punto y estructura, y tú decides 1 / ½ / 0 viendo la frase modelo.
+## Cómo se hace el examen
+Pregunta a pregunta (Anterior / Siguiente, atajos ← → y A-D). Orden: 30 test, vocabulario, lectura y 3 frases de writing.
+- **Pista** (máx. 3 por pregunta, cada una resta 0,05): 1) el tema y su regla; 2) la palabra pista y la trampa del tema (método de 3 pasos de la guía); 3) quita 2 opciones incorrectas.
+- **Corregir**: bloquea la respuesta y muestra la correcta, la explicación y la nota de esa pregunta; arriba va la nota de lo corregido. También corrige vocabulario, lectura y writing.
+- Las pistas solo existen en las preguntas de test.
 
-## Contenido
-`data/ingles.js`: 124 preguntas (70 del banco oficial, 26 de la muestra oficial, 28 extra), 60 palabras, 5 textos oficiales CF24 + «A Healthy Lifestyle», 18 modelos de writing, verbos irregulares.
-Las frases True/False de los textos están redactadas para practicar (no son las del examen). Las preguntas «Extra» no son del profesor.
+## Modelo × nivel
+- **Modelo A / B**: dos exámenes fijos (pueden compartir preguntas) con preguntas **solo de la guía** (2 por tema + 2 extras de otros temas = 30). Aleatorio genera uno nuevo.
+- **Sencillo / Medio / Alto**: eligen, dentro de la guía, las preguntas más fáciles o más trabajadas de cada tema (dificultad asignada a mano), y cambian el reparto de vocabulario y los temas de writing. Sencillo añade botón Pista.
+- **Supremo**: lo que más has fallado. Test = tus 30 preguntas más falladas (A) o las 30 siguientes (B); vocabulario, texto y frases de writing también salen de tus fallos. Si aún no tienes suficientes fallos, se completa con lo más difícil. Sin nombre de tema.
+
+## Puntuación
+Test 6 puntos: +0,20 / −0,05 / 0 en blanco. Preguntas cortas 4 puntos sin penalización (reparto no publicado: vocabulario 1 · lectura 1 · writing 2, editable en `pesos`, `data/ingles.js`).
+La guía dice que el examen real trae 6 frases de lectura; en ella solo hay 4 por texto (y 3 en la muestra oficial), así que el simulacro usa esas.
+El progreso se guarda en el navegador; Progreso → Exportar/Importar para llevarlo a otro equipo.

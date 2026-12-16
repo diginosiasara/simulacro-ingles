@@ -87,7 +87,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«usually» = rutina → present simple. Sujeto plural (nurses): check, sin -s.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G1.2",
@@ -101,7 +102,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«right now» = ahora mismo → present continuous: is + talking.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G1.3",
@@ -115,7 +117,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«normally» = rutina → present simple. The laboratory = it → analyses (lleva -s).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G1.4",
@@ -129,7 +132,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«Look!» y «at the moment» = ahora → continuous: is fixing. Nunca «fixing» solo.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G1.5",
@@ -143,7 +147,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«How often» (frecuencia) → present simple: How often do you do…? (auxiliar do + verbo base).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G2.1",
@@ -157,7 +162,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "advise + persona + TO + verbo: advised the patient to drink.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G2.2",
@@ -171,7 +177,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "like (gustos) + -ING: doesn’t like arriving.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G2.3",
@@ -185,7 +192,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "Tras preposición (in) siempre -ING: interested in studying. «to studying» ✘ no encaja aquí.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G2.4",
@@ -199,7 +207,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "like (gustos) + -ING: don’t like working.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G2.5",
@@ -213,7 +222,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "need + TO + verbo: need to finish.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G3.1",
@@ -227,7 +237,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«ago» siempre = past simple: started.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G3.2",
@@ -241,7 +252,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«already» = present perfect: has seen (see → saw → seen).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G3.3",
@@ -255,7 +267,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«yesterday» = past simple. Negativo: didn’t + verbo base: didn’t have.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G3.4",
@@ -269,7 +282,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«just» = present perfect: has just received.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G3.5",
@@ -283,7 +297,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«ever … before» = present perfect: Have you ever worked…?",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G4.1",
@@ -297,7 +312,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«than» = comparativo. Tiring es largo → more tiring.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G4.2",
@@ -311,7 +327,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«in the city» = superlativo. Modern es largo → the most modern.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G4.3",
@@ -325,7 +342,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«than» = comparativo. Quick es corto → quicker.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G4.4",
@@ -339,7 +357,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "the + superlativo. busy → the busiest (y→ie + est).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G4.5",
@@ -353,7 +372,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«than» = comparativo. good es irregular: good → better → the best.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G5.1",
@@ -367,7 +387,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "El turno lo fija el hospital (horario oficial) → present simple: starts (con -s).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G5.2",
@@ -381,7 +402,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Horario fijo («every weekday») → present simple: opens.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G5.3",
@@ -395,7 +417,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Plan personal para el futuro → present continuous: are watching.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G5.4",
@@ -409,7 +432,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "Horario del turno → present simple: What time does your shift start?",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G5.5",
@@ -423,7 +447,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "Con I: have (present simple de to have). «is having» y «has» no concuerdan con I.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G6.1",
@@ -437,7 +462,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Una enfermera cualquiera (no concreta), sonido de consonante → a.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G6.2",
@@ -451,7 +477,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "Se habla de una sala concreta que ya se conoce → the.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G6.3",
@@ -465,7 +492,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Profesión con be + singular → a doctor (sonido de consonante).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G6.4",
@@ -479,7 +507,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "Hospital concreto («where I work») → The. Va con mayúscula por empezar la frase.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G6.5",
@@ -493,7 +522,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "appointment empieza por sonido de vocal → an (a/an dependen del sonido).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G7.1",
@@ -507,7 +537,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«mandatory» = obligación → must.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G7.2",
@@ -521,7 +552,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Prohibido → mustn’t. «don’t have to» significaría que no hace falta.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G7.3",
@@ -535,7 +567,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "«yet» y «alone»: aún no puede / no se le permite → can’t.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G7.4",
@@ -549,7 +582,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "Obligación de seguridad → must.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G7.5",
@@ -563,7 +597,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«not allowed» = prohibido → mustn’t.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G8.1",
@@ -577,7 +612,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Acción larga (was preparing) + acción corta que la interrumpe (arrived).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G8.2",
@@ -591,7 +627,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Larga: was checking. Corta que interrumpe: went (out).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G8.3",
@@ -605,7 +642,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Larga negativa: weren’t working (they = were). Corta: sounded.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G8.4",
@@ -619,7 +657,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Acción corta: went off. Acción larga en curso: was waiting.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G8.5",
@@ -633,7 +672,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Larga: was driving. Corta que interrumpe: started.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G9.1",
@@ -647,7 +687,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Past perfect = had + participio: had checked. «hads» no existe.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G9.2",
@@ -661,7 +702,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "had not + participio: take → took → taken, así que had not taken.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G9.3",
@@ -675,7 +717,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "had + participio: had prepared (has/have no son past perfect).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G9.4",
@@ -689,7 +732,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "hadn’t + participio: set → set → set, así que hadn’t set up.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G9.5",
@@ -703,7 +747,8 @@ window.ENG={
    ],
    "c": 3,
    "exp": "had not + participio: become → became → become, así que had not become.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G10.1",
@@ -717,7 +762,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "1ª condicional: If + presente → will + verbo base: will feel.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G10.2",
@@ -731,7 +777,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«If I were you» = 2ª condicional → would + verbo base: would call.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G10.3",
@@ -745,7 +792,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "If + presente (doesn’t arrive) → will + verbo: will delay.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G10.4",
@@ -759,7 +807,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "If + pasado (had) → would + verbo: would do.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G10.5",
@@ -773,7 +822,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "If + presente (take) → will feel. Mira la otra mitad: sale «feel» sin to.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G11.1",
@@ -787,7 +837,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Orden: tamaño (small) → color (blue) → propósito (surgical): small blue surgical.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G11.2",
@@ -801,7 +852,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Solución del profesor: tamaño (large) → edad (new) → modern.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G11.3",
@@ -815,7 +867,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "Solución del profesor: clean → long → white (el color va casi al final).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G11.4",
@@ -829,7 +882,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "Solución del profesor: painful (opinión) → deep → small.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G11.5",
@@ -843,7 +897,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "⚠ Pregunta ambigua. El solucionario del profesor marca «new advanced medical»; por el orden (opinión → edad → propósito) saldría «advanced new medical». En el examen se valida la del profesor; si te sale algo parecido, pregúntaselo.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G12.1",
@@ -857,7 +912,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "who = persona (nurse).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G12.2",
@@ -871,7 +927,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "which = cosa (machine).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G12.3",
@@ -885,7 +942,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "who = persona (patient).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 1
   },
   {
    "id": "G12.4",
@@ -899,7 +957,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "where = lugar (room).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G12.5",
@@ -913,7 +972,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "whose = posesión (the doctor’s phone).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G13.1",
@@ -927,7 +987,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Un paso atrás: is → was.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G13.2",
@@ -941,7 +1002,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Un paso atrás: feel → felt.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G13.3",
@@ -955,7 +1017,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "have finished → had finished (present perfect → past perfect).",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G13.4",
@@ -969,7 +1032,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "saw → had seen y yesterday → the day before.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G13.5",
@@ -983,7 +1047,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "are going → were going.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G14.1",
@@ -997,7 +1062,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«yesterday» = pasado → was + participio: was performed.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G14.2",
@@ -1011,7 +1077,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«now» = presente → is + participio: is taken.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G14.3",
@@ -1025,7 +1092,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«tomorrow» = futuro → will be + participio: will be checked.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 3
   },
   {
    "id": "G14.4",
@@ -1039,7 +1107,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«regularly» = presente simple → is + participio: is cleaned.",
-   "origen": "guia"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "G14.5",
@@ -1053,399 +1122,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Presente pasivo: is + participio: is asked.",
-   "origen": "guia"
-  },
-  {
-   "id": "X1.1",
-   "tema": 1,
-   "q": "The pharmacist ___ the medicines every morning.",
-   "o": [
-    "is delivering",
-    "delivers",
-    "deliver",
-    "delivering"
-   ],
-   "c": 1,
-   "exp": "«every morning» = rutina → present simple. The pharmacist = he/she → delivers.",
-   "origen": "extra"
-  },
-  {
-   "id": "X1.2",
-   "tema": 1,
-   "q": "Be quiet, please. The cleaner ___ the floor at the moment.",
-   "o": [
-    "cleans",
-    "clean",
-    "is cleaning",
-    "cleaning"
-   ],
-   "c": 2,
-   "exp": "«at the moment» = ahora → continuous: is cleaning.",
-   "origen": "extra"
-  },
-  {
-   "id": "X2.1",
-   "tema": 2,
-   "q": "She enjoys ___ with elderly patients.",
-   "o": [
-    "to work",
-    "working",
-    "work",
-    "to working"
-   ],
-   "c": 1,
-   "exp": "enjoy (gustos) + -ING: enjoys working.",
-   "origen": "extra"
-  },
-  {
-   "id": "X2.2",
-   "tema": 2,
-   "q": "The nurse asked me ___ the window.",
-   "o": [
-    "opening",
-    "open",
-    "to open",
-    "opened"
-   ],
-   "c": 2,
-   "exp": "ask + persona + TO + verbo: asked me to open.",
-   "origen": "extra"
-  },
-  {
-   "id": "X3.1",
-   "tema": 3,
-   "q": "We ___ the blood samples two hours ago.",
-   "o": [
-    "have analysed",
-    "analysed",
-    "analyse",
-    "has analysed"
-   ],
-   "c": 1,
-   "exp": "«ago» siempre = past simple: analysed.",
-   "origen": "extra"
-  },
-  {
-   "id": "X3.2",
-   "tema": 3,
-   "q": "I ___ never ___ a patient with that condition.",
-   "o": [
-    "did / see",
-    "have / saw",
-    "have / seen",
-    "has / seen"
-   ],
-   "c": 2,
-   "exp": "«never» = present perfect: have + participio (see → saw → seen).",
-   "origen": "extra"
-  },
-  {
-   "id": "X4.1",
-   "tema": 4,
-   "q": "The new machine is ___ than the old one.",
-   "o": [
-    "more fast",
-    "fastest",
-    "faster",
-    "the faster"
-   ],
-   "c": 2,
-   "exp": "«than» = comparativo. Fast es corto → faster.",
-   "origen": "extra"
-  },
-  {
-   "id": "X4.2",
-   "tema": 4,
-   "q": "This is ___ ward in the whole hospital.",
-   "o": [
-    "the quietest",
-    "quieter",
-    "more quiet",
-    "quietest"
-   ],
-   "c": 0,
-   "exp": "«in the whole hospital» = superlativo: the + quietest.",
-   "origen": "extra"
-  },
-  {
-   "id": "X5.1",
-   "tema": 5,
-   "q": "The bus to the hospital ___ at 8:15 every morning.",
-   "o": [
-    "is leaving",
-    "leaves",
-    "leave",
-    "leaving"
-   ],
-   "c": 1,
-   "exp": "Horario fijo de transporte → present simple: leaves (con -s).",
-   "origen": "extra"
-  },
-  {
-   "id": "X5.2",
-   "tema": 5,
-   "q": "I ___ my cousin for lunch on Saturday.",
-   "o": [
-    "meet",
-    "am meeting",
-    "meeting",
-    "meets"
-   ],
-   "c": 1,
-   "exp": "Plan personal ya acordado → present continuous: am meeting.",
-   "origen": "extra"
-  },
-  {
-   "id": "X6.1",
-   "tema": 6,
-   "q": "He is ___ honest doctor.",
-   "o": [
-    "a",
-    "the",
-    "an",
-    "—"
-   ],
-   "c": 2,
-   "exp": "honest empieza con sonido de vocal (la h no se pronuncia) → an.",
-   "origen": "extra"
-  },
-  {
-   "id": "X6.2",
-   "tema": 6,
-   "q": "___ nurses work very hard in this hospital.",
-   "o": [
-    "The",
-    "A",
-    "An",
-    "—"
-   ],
-   "c": 3,
-   "exp": "Plural en general → no lleva artículo.",
-   "origen": "extra"
-  },
-  {
-   "id": "X7.1",
-   "tema": 7,
-   "q": "You ___ bring your ID card tomorrow. It isn’t necessary.",
-   "o": [
-    "don’t have to",
-    "mustn’t",
-    "must",
-    "can’t"
-   ],
-   "c": 0,
-   "exp": "«No es necesario» = don’t have to (mustn’t sería prohibido).",
-   "origen": "extra"
-  },
-  {
-   "id": "X7.2",
-   "tema": 7,
-   "q": "The results ___ be ready tomorrow, but I’m not sure.",
-   "o": [
-    "must",
-    "might",
-    "mustn’t",
-    "don’t have to"
-   ],
-   "c": 1,
-   "exp": "No estás seguro = probabilidad → might.",
-   "origen": "extra"
-  },
-  {
-   "id": "X8.1",
-   "tema": 8,
-   "q": "The patient ___ (sleep) when the nurse ___ (come) in.",
-   "o": [
-    "slept / was coming",
-    "was sleeping / came",
-    "was sleeping / was coming",
-    "slept / came"
-   ],
-   "c": 1,
-   "exp": "Acción larga: was sleeping. Acción corta que interrumpe: came.",
-   "origen": "extra"
-  },
-  {
-   "id": "X8.2",
-   "tema": 8,
-   "q": "I ___ (have) lunch when my phone ___ (ring).",
-   "o": [
-    "was having / rang",
-    "had / was ringing",
-    "was having / was ringing",
-    "have / rang"
-   ],
-   "c": 0,
-   "exp": "Larga: was having. Corta que interrumpe: rang.",
-   "origen": "extra"
-  },
-  {
-   "id": "X9.1",
-   "tema": 9,
-   "q": "When I arrived, the doctor ___ already ___ the ward.",
-   "o": [
-    "has / left",
-    "had / left",
-    "have / left",
-    "had / leaving"
-   ],
-   "c": 1,
-   "exp": "Pasó antes que «arrived» → past perfect: had left.",
-   "origen": "extra"
-  },
-  {
-   "id": "X9.2",
-   "tema": 9,
-   "q": "She ___ never ___ so much blood before that day.",
-   "o": [
-    "has / seen",
-    "had / saw",
-    "had / seen",
-    "have / seen"
-   ],
-   "c": 2,
-   "exp": "had + participio: had never seen (see → saw → seen).",
-   "origen": "extra"
-  },
-  {
-   "id": "X10.1",
-   "tema": 10,
-   "q": "If you ___ more water, you will feel better.",
-   "o": [
-    "drank",
-    "would drink",
-    "drink",
-    "will drink"
-   ],
-   "c": 2,
-   "exp": "Mira la otra mitad: will feel → If + presente: drink.",
-   "origen": "extra"
-  },
-  {
-   "id": "X10.2",
-   "tema": 10,
-   "q": "If I had more time, I ___ a second language.",
-   "o": [
-    "will study",
-    "would study",
-    "study",
-    "studied"
-   ],
-   "c": 1,
-   "exp": "If + pasado (had) → would + verbo: would study.",
-   "origen": "extra"
-  },
-  {
-   "id": "X11.1",
-   "tema": 11,
-   "q": "She bought a ___ bag.",
-   "o": [
-    "leather brown beautiful",
-    "beautiful brown leather",
-    "brown beautiful leather",
-    "beautiful leather brown"
-   ],
-   "c": 1,
-   "exp": "Opinión (beautiful) → color (brown) → material (leather).",
-   "origen": "extra"
-  },
-  {
-   "id": "X11.2",
-   "tema": 11,
-   "q": "He has a ___ car.",
-   "o": [
-    "red small old",
-    "small old red",
-    "old small red",
-    "small red old"
-   ],
-   "c": 1,
-   "exp": "Tamaño (small) → edad (old) → color (red).",
-   "origen": "extra"
-  },
-  {
-   "id": "X12.1",
-   "tema": 12,
-   "q": "The doctor ___ examined him is a specialist.",
-   "o": [
-    "which",
-    "who",
-    "where",
-    "whose"
-   ],
-   "c": 1,
-   "exp": "who = persona (the doctor).",
-   "origen": "extra"
-  },
-  {
-   "id": "X12.2",
-   "tema": 12,
-   "q": "The report, ___ arrived this morning, is very long.",
-   "o": [
-    "that",
-    "who",
-    "which",
-    "where"
-   ],
-   "c": 2,
-   "exp": "Con comas nunca «that»; es una cosa → which.",
-   "origen": "extra"
-  },
-  {
-   "id": "X13.1",
-   "tema": 13,
-   "q": "She said, “I am tired.” → She said that she ___ tired.",
-   "o": [
-    "is",
-    "was",
-    "were",
-    "has been"
-   ],
-   "c": 1,
-   "exp": "Un paso atrás: am → was (y I → she).",
-   "origen": "extra"
-  },
-  {
-   "id": "X13.2",
-   "tema": 13,
-   "q": "He said, “I will call you tomorrow.” → He said that he ___ call me the next day.",
-   "o": [
-    "will",
-    "would",
-    "can",
-    "is going to"
-   ],
-   "c": 1,
-   "exp": "will → would; tomorrow → the next day.",
-   "origen": "extra"
-  },
-  {
-   "id": "X14.1",
-   "tema": 14,
-   "q": "The patients ___ every four hours.",
-   "o": [
-    "is checked",
-    "are checked",
-    "check",
-    "were checking"
-   ],
-   "c": 1,
-   "exp": "Presente pasivo con sujeto plural: are + participio: are checked.",
-   "origen": "extra"
-  },
-  {
-   "id": "X14.2",
-   "tema": 14,
-   "q": "The report ___ by the nurse last night.",
-   "o": [
-    "was written",
-    "is written",
-    "wrote",
-    "has written"
-   ],
-   "c": 0,
-   "exp": "«last night» = pasado → was + participio: was written.",
-   "origen": "extra"
+   "origen": "guia",
+   "nivel": 2
   },
   {
    "id": "O1",
@@ -1459,7 +1137,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«at the moment» = ahora → present continuous: are working.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 1
   },
   {
    "id": "O2",
@@ -1473,7 +1152,8 @@ window.ENG={
    ],
    "c": 3,
    "exp": "«usually» = rutina → present simple; she → starts (con -s).",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 1
   },
   {
    "id": "O3",
@@ -1487,7 +1167,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "love (gustos) + -ING: loves eating.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 1
   },
   {
    "id": "O4",
@@ -1501,7 +1182,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "want + TO + verbo: want to call.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O5",
@@ -1515,7 +1197,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«yet» = present perfect: haven’t + participio (finished).",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O6",
@@ -1529,7 +1212,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«yesterday» = past simple. see → saw (irregular; «seed» no existe).",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O7",
@@ -1543,7 +1227,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«than» = comparativo. Beautiful es largo → more beautiful (nunca mezclar -er y more).",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O8",
@@ -1557,7 +1242,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«in class» = superlativo. Interesting es largo → the most interesting.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O9",
@@ -1571,7 +1257,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Horario oficial → present simple con -s: starts.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O10",
@@ -1585,7 +1272,8 @@ window.ENG={
    ],
    "c": 3,
    "exp": "Plan personal para el futuro → present continuous: are visiting.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O11",
@@ -1599,7 +1287,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "Un gato cualquiera, sonido de consonante → a.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 1
   },
   {
    "id": "O12",
@@ -1613,7 +1302,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "Coche concreto, identificado («you bought») → the.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O13",
@@ -1627,7 +1317,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Regla = prohibido → mustn’t.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 1
   },
   {
    "id": "O14",
@@ -1641,7 +1332,8 @@ window.ENG={
    ],
    "c": 3,
    "exp": "«pero pueden si quieren» = no es obligatorio → don’t have to. (En el PDF las letras salen como e-h: es una errata de maquetación.)",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O15",
@@ -1655,7 +1347,8 @@ window.ENG={
    ],
    "c": 3,
    "exp": "Acción larga: were working (we = were). Corta que interrumpe: knocked.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O16",
@@ -1669,7 +1362,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "«while» + acción larga: she was running.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O17",
@@ -1683,7 +1377,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "«yet» + antes de otra acción del pasado → past perfect negativo: hadn’t eaten.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O18",
@@ -1697,7 +1392,8 @@ window.ENG={
    ],
    "c": 3,
    "exp": "«If I were» = 2ª condicional → would + verbo: would win.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O19",
@@ -1711,7 +1407,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "Mira la otra mitad: will come → If + presente: need (nunca «will need»).",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O20",
@@ -1725,7 +1422,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "Opinión (amazing) → tamaño (huge) → color (red) → propósito (sports).",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O21",
@@ -1739,7 +1437,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "whose = posesión (the house’s door).",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O22",
@@ -1753,7 +1452,8 @@ window.ENG={
    ],
    "c": 1,
    "exp": "Con comas nunca «that»; es una cosa → which.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O23",
@@ -1767,7 +1467,8 @@ window.ENG={
    ],
    "c": 3,
    "exp": "Un paso atrás: am using → was using (he → was).",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O24",
@@ -1781,7 +1482,8 @@ window.ENG={
    ],
    "c": 0,
    "exp": "will → would; tomorrow → the next day.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   },
   {
    "id": "O25",
@@ -1795,7 +1497,8 @@ window.ENG={
    ],
    "c": 2,
    "exp": "Pasado → was + participio; singular → was: was bought.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 2
   },
   {
    "id": "O26",
@@ -1809,344 +1512,345 @@ window.ENG={
    ],
    "c": 3,
    "exp": "Futuro pasivo: will be + participio (eaten) + by them.",
-   "origen": "oficial"
+   "origen": "oficial",
+   "nivel": 3
   }
  ],
  "vocab": [
   {
    "w": "Patient",
    "es": "paciente",
-   "d": "the person receiving medical care",
+   "d": "the person receiving medical care.",
    "pool": "A"
   },
   {
    "w": "Chart",
    "es": "historia clínica",
-   "d": "patient’s medical records",
+   "d": "patient's medical records.",
    "pool": "A"
   },
   {
-   "w": "Vitals / vital signs",
+   "w": "Vitals (or vital signs)",
    "es": "constantes vitales",
-   "d": "key measurements of body function (temperature, pulse, blood pressure)",
+   "d": "key measurements of body. function (temperature, pulse, blood pressure, etc.).",
    "pool": "A"
   },
   {
    "w": "Ambulate",
    "es": "ayudar a caminar",
-   "d": "to assist a patient with walking",
+   "d": "to assist a patient with walking.",
    "pool": "A"
   },
   {
    "w": "Hygiene",
    "es": "higiene",
-   "d": "practices to maintain cleanliness and health",
+   "d": "practices to maintain cleanliness and health.",
    "pool": "A"
   },
   {
    "w": "Bathe",
    "es": "bañar, asear",
-   "d": "to wash a patient’s body",
+   "d": "to wash a patient's body.",
    "pool": "A"
   },
   {
    "w": "Toilet",
    "es": "ayudar a ir al baño",
-   "d": "to assist a patient with using the bathroom",
+   "d": "to assist a patient with using the bathroom.",
    "pool": "A"
   },
   {
-   "w": "ADL",
+   "w": "ADL (Activities of Daily Living)",
    "es": "actividades de la vida diaria",
-   "d": "Activities of Daily Living: basic self-care tasks (bathing, dressing…)",
+   "d": "basic self-care tasks (bathing, dressing, etc.).",
    "pool": "A"
   },
   {
    "w": "Stethoscope",
    "es": "estetoscopio",
-   "d": "tool to listen to heart and lungs",
+   "d": "tool to listen to heart and lungs.",
    "pool": "A"
   },
   {
    "w": "Bedpan",
    "es": "cuña",
-   "d": "portable toilet for bedridden patients",
+   "d": "portable toilet for bedridden patients.",
    "pool": "A"
   },
   {
    "w": "Wheelchair",
    "es": "silla de ruedas",
-   "d": "chair with wheels for patients with mobility issues",
+   "d": "chair with wheels for patients with mobility issues.",
    "pool": "A"
   },
   {
-   "w": "IV (intravenous)",
+   "w": "IV (Intravenous)",
    "es": "vía intravenosa",
-   "d": "a thin tube inserted into a vein to deliver fluids or medication",
+   "d": "a thin tube inserted into a vein to deliver fluids or medication.",
    "pool": "A"
   },
   {
    "w": "Pain",
    "es": "dolor",
-   "d": "physical discomfort",
+   "d": "Physical discomfort.",
    "pool": "A"
   },
   {
    "w": "Hungry",
    "es": "hambriento",
-   "d": "needing food",
+   "d": "Needing food.",
    "pool": "A"
   },
   {
    "w": "Thirsty",
    "es": "sediento",
-   "d": "needing to drink",
+   "d": "Needing to drink.",
    "pool": "A"
   },
   {
    "w": "Help",
    "es": "ayuda",
-   "d": "request for assistance",
+   "d": "Request for assistance.",
    "pool": "A"
   },
   {
    "w": "Nausea",
    "es": "náuseas",
-   "d": "feeling like you might vomit",
+   "d": "feeling like you might vomit.",
    "pool": "A"
   },
   {
    "w": "Dizzy",
    "es": "mareado",
-   "d": "feeling lightheaded or unsteady",
+   "d": "feeling lightheaded or unsteady.",
    "pool": "A"
   },
   {
    "w": "Fever",
    "es": "fiebre",
-   "d": "high body temperature",
+   "d": "high body temperature.",
    "pool": "A"
   },
   {
    "w": "Rash",
    "es": "sarpullido",
-   "d": "an area of irritated or swollen skin",
+   "d": "an area of irritated or swollen skin.",
    "pool": "A"
   },
   {
    "w": "Medication",
    "es": "medicación",
-   "d": "a substance used to treat illness",
+   "d": "a substance used to treat illness.",
    "pool": "A"
   },
   {
    "w": "Dosage",
    "es": "dosis",
-   "d": "the amount of medication to be taken at one time",
+   "d": "the amount of medication to be taken at one time.",
    "pool": "A"
   },
   {
    "w": "Pill",
    "es": "pastilla",
-   "d": "solid medication taken by mouth",
+   "d": "solid medication taken by mouth.",
    "pool": "A"
   },
   {
-   "w": "Side effects",
+   "w": "Side Effects",
    "es": "efectos secundarios",
-   "d": "unwanted reactions to medication",
+   "d": "unwanted reactions to medication.",
    "pool": "A"
   },
   {
-   "w": "Wound care",
+   "w": "Wound Care",
    "es": "cuidado de heridas",
-   "d": "cleaning and dressing an injury",
+   "d": "cleaning and dressing an injury.",
    "pool": "A"
   },
   {
-   "w": "Blood draw",
+   "w": "Blood Draw",
    "es": "extracción de sangre",
-   "d": "taking a blood sample for testing",
+   "d": "taking a blood sample for testing.",
    "pool": "A"
   },
   {
    "w": "Injections",
    "es": "inyecciones",
-   "d": "giving medicine with a needle",
+   "d": "giving medicine with a needle.",
    "pool": "A"
   },
   {
-   "w": "CPR",
+   "w": "CPR (Cardiopulmonary Resuscitation)",
    "es": "RCP (reanimación)",
-   "d": "Cardiopulmonary Resuscitation: emergency technique to help someone whose heart has stopped",
+   "d": "emergency technique to help someone whose heart has stopped.",
    "pool": "A"
   },
   {
    "w": "Specimen",
    "es": "muestra",
-   "d": "a sample of biological material (blood, tissue…) collected for analysis",
+   "d": "a sample of biological material (blood, tissue, etc.) collected for analysis.",
    "pool": "B"
   },
   {
    "w": "Analyte",
    "es": "analito",
-   "d": "the specific substance being measured within the specimen",
+   "d": "the specific substance (glucose, bacteria, etc.) being measured within the specimen.",
    "pool": "B"
   },
   {
    "w": "Calibration",
    "es": "calibración",
-   "d": "adjusting a measuring device to align with a known standard",
+   "d": "adjusting a measuring device to ensure it aligns with a known standard.",
    "pool": "B"
   },
   {
    "w": "Sensitivity",
    "es": "sensibilidad",
-   "d": "a test’s ability to correctly identify those with a disease",
+   "d": "a test's ability to correctly identify those with a disease.",
    "pool": "B"
   },
   {
    "w": "Quality Control (QC)",
    "es": "control de calidad",
-   "d": "procedures using samples with known values to verify the accuracy of a test",
+   "d": "procedures utilizing samples with known values to verify the accuracy of a test.",
    "pool": "B"
   },
   {
-   "w": "Positive control",
+   "w": "Positive Control",
    "es": "control positivo",
-   "d": "QC sample known to contain the analyte",
+   "d": "a QC sample known to contain the analyte, ensuring the test can detect it.",
    "pool": "B"
   },
   {
-   "w": "Negative control",
+   "w": "Negative Control",
    "es": "control negativo",
-   "d": "QC sample known to lack the analyte (avoids false positives)",
+   "d": "a QC sample known to lack the analyte, ensuring the test won't give false positives.",
    "pool": "B"
   },
   {
    "w": "Reagent",
    "es": "reactivo",
-   "d": "substance used in an assay to cause a chemical reaction that helps detect the analyte",
+   "d": "a substance used in an assay to cause a chemical reaction that helps detect the analyte.",
    "pool": "B"
   },
   {
-   "w": "Reference range",
+   "w": "Reference Range",
    "es": "rango de referencia",
-   "d": "the normal or expected value range for an analyte",
+   "d": "the normal or expected value range for a particular analyte.",
    "pool": "B"
   },
   {
-   "w": "Quantitative result",
+   "w": "Quantitative Result",
    "es": "resultado cuantitativo",
-   "d": "a numerical measurement (e.g. glucose at 100 mg/dL)",
+   "d": "a numerical measurement of the analyte (e.g., glucose at 100mg/dL).",
    "pool": "B"
   },
   {
-   "w": "Qualitative result",
+   "w": "Qualitative Result",
    "es": "resultado cualitativo",
-   "d": "descriptive: presence/absence of an analyte (e.g. “positive”)",
+   "d": "descriptive, indicating the presence/absence of an analyte (e.g., «positive» for pregnancy).",
    "pool": "B"
   },
   {
-   "w": "Confirmatory test",
+   "w": "Confirmatory Test",
    "es": "prueba confirmatoria",
-   "d": "a more specific test after a positive screening",
+   "d": "a more specific test performed after a positive initial screening to verify the result.",
    "pool": "B"
   },
   {
    "w": "Hemoglobin",
    "es": "hemoglobina",
-   "d": "protein in red blood cells that carries oxygen",
+   "d": "the protein in red blood cells that carries oxygen.",
    "pool": "B"
   },
   {
    "w": "Hematocrit",
    "es": "hematocrito",
-   "d": "percentage of blood volume made up of red blood cells",
+   "d": "percentage of blood volume made up of red blood cells.",
    "pool": "B"
   },
   {
-   "w": "White blood cells (WBCs)",
+   "w": "White Blood Cells (WBCs)",
    "es": "glóbulos blancos",
-   "d": "cells of the immune system",
+   "d": "cells of the immune system, including various types with specific functions.",
    "pool": "B"
   },
   {
    "w": "Platelets",
    "es": "plaquetas",
-   "d": "cell fragments involved in blood clotting",
+   "d": "cell fragments involved in blood clotting.",
    "pool": "B"
   },
   {
    "w": "Culture",
    "es": "cultivo",
-   "d": "growing microorganisms in a controlled laboratory",
+   "d": "the process of growing microorganisms in a controlled laboratory environment.",
    "pool": "B"
   },
   {
    "w": "Bacteria",
    "es": "bacterias",
-   "d": "single-celled organisms, some cause infections",
+   "d": "single-celled organisms, some of which can cause infections.",
    "pool": "B"
   },
   {
    "w": "Viruses",
    "es": "virus",
-   "d": "microscopic parasites that need host cells to reproduce",
+   "d": "microscopic parasites that require host cells to reproduce; causes of many illnesses.",
    "pool": "B"
   },
   {
-   "w": "Antibiotic susceptibility testing",
+   "w": "Antibiotic Susceptibility Testing",
    "es": "antibiograma",
-   "d": "determines which antibiotics work against a bacterial infection",
+   "d": "determines which antibiotics are effective against a specific bacterial infection.",
    "pool": "B"
   },
   {
    "w": "Histology",
    "es": "histología",
-   "d": "study of the structure and composition of tissues",
+   "d": "the study of the structure and composition of tissues.",
    "pool": "B"
   },
   {
    "w": "Cytology",
    "es": "citología",
-   "d": "study of individual cell structure and function",
+   "d": "the study of individual cell structure and function.",
    "pool": "B"
   },
   {
    "w": "Biopsy",
    "es": "biopsia",
-   "d": "removal of a small tissue sample for diagnostic examination",
+   "d": "the removal of a small sample of tissue for diagnostic examination.",
    "pool": "B"
   },
   {
    "w": "Staining",
    "es": "tinción",
-   "d": "applying coloured dyes to see cell parts under a microscope",
+   "d": "applying colorful dyes to highlight specific cellular components for better visualization under a microscope.",
    "pool": "B"
   },
   {
    "w": "Electrolytes",
    "es": "electrolitos",
-   "d": "essential minerals that carry electrical charges (sodium, potassium…)",
+   "d": "essential minerals in the body that carry electrical charges (sodium, potassium, chloride, etc.).",
    "pool": "B"
   },
   {
    "w": "Enzymes",
    "es": "enzimas",
-   "d": "proteins that speed up chemical reactions in the body",
+   "d": "proteins that speed up specific chemical reactions in the body.",
    "pool": "B"
   },
   {
    "w": "Hormones",
    "es": "hormonas",
-   "d": "chemical messengers secreted by glands",
+   "d": "chemical messengers secreted by glands, regulating various bodily functions.",
    "pool": "B"
   },
   {
    "w": "Antibodies",
    "es": "anticuerpos",
-   "d": "immune proteins that bind to specific foreign substances (antigens)",
+   "d": "immune proteins that recognize and bind to specific foreign substances (antigens).",
    "pool": "B"
   },
   {
@@ -2172,6 +1876,42 @@ window.ENG={
    "es": "teletrabajo",
    "d": "Someone who works remotely and travels, often relying on technology to stay connected.",
    "pool": "C"
+  },
+  {
+   "w": "Fad diet",
+   "es": "dieta de moda",
+   "d": "a trendy diet promoting quick results, often without a strong scientific basis.",
+   "pool": "D"
+  },
+  {
+   "w": "Restrictive",
+   "es": "restrictivo",
+   "d": "eliminating or severely limiting whole food groups.",
+   "pool": "D"
+  },
+  {
+   "w": "Evidence-based",
+   "es": "basado en la evidencia",
+   "d": "supported by scientific research.",
+   "pool": "D"
+  },
+  {
+   "w": "Peer-reviewed studies",
+   "es": "estudios revisados por pares",
+   "d": "research evaluated by experts in the field.",
+   "pool": "D"
+  },
+  {
+   "w": "Nutrient deficiency",
+   "es": "déficit de nutrientes",
+   "d": "lacking essential vitamins or minerals.",
+   "pool": "D"
+  },
+  {
+   "w": "Sustainability",
+   "es": "sostenibilidad",
+   "d": "ability to maintain something long-term.",
+   "pool": "D"
   }
  ],
  "textos": [
@@ -2203,16 +1943,6 @@ window.ENG={
      "s": "Sending a report to the wrong email address has no consequences.",
      "v": false,
      "e": "Un error simple (email equivocado) «can have serious consequences»."
-    },
-    {
-     "s": "Medical records include test results.",
-     "v": true,
-     "e": "«including their medical history, diagnoses, treatments and test results»."
-    },
-    {
-     "s": "Strong passwords can help protect digital records.",
-     "v": true,
-     "e": "«Strong passwords and secure systems help protect patient data.»"
     }
    ],
    "oficial": true
@@ -2245,16 +1975,6 @@ window.ENG={
      "s": "If you feel pain, you should keep training.",
      "v": false,
      "e": "«Ignoring pain and continuing to train may make the problem worse.»"
-    },
-    {
-     "s": "All sports injuries happen suddenly.",
-     "v": false,
-     "e": "«Some injuries happen suddenly, while others develop slowly»: no todas son repentinas."
-    },
-    {
-     "s": "Ankle sprains are common in basketball and football.",
-     "v": true,
-     "e": "«Ankle sprains are particularly common in sports such as basketball and football.»"
     }
    ],
    "oficial": true
@@ -2288,16 +2008,6 @@ window.ENG={
      "s": "Visitors can help protect others by covering coughs.",
      "v": true,
      "e": "Patients and visitors: «covering coughs … can help protect everyone»."
-    },
-    {
-     "s": "Equipment and surfaces are cleaned regularly.",
-     "v": true,
-     "e": "«Medical equipment and frequently touched surfaces must also be cleaned regularly.»"
-    },
-    {
-     "s": "Visitors with infectious symptoms should still visit patients as normal.",
-     "v": false,
-     "e": "Deben evitar las visitas si tienen síntomas infecciosos («avoiding visits when experiencing … infectious symptoms»)."
     }
    ],
    "oficial": true
@@ -2330,16 +2040,6 @@ window.ENG={
      "s": "AI can help with appointments and paperwork.",
      "v": true,
      "e": "«managing appointments, organising medical records and reducing paperwork»."
-    },
-    {
-     "s": "AI can analyse medical images.",
-     "v": true,
-     "e": "«from analysing medical images to organising patient information»."
-    },
-    {
-     "s": "AI does not raise any concerns about privacy.",
-     "v": false,
-     "e": "«There are also concerns about patient privacy and data security.»"
     }
    ],
    "oficial": true
@@ -2373,16 +2073,6 @@ window.ENG={
      "s": "Experts recommend using your phone before bed.",
      "v": false,
      "e": "Los expertos recomiendan «avoiding screens before bedtime»."
-    },
-    {
-     "s": "Sleeping too little can affect mood and concentration.",
-     "v": true,
-     "e": "«tiredness, difficulty concentrating and changes in their mood»."
-    },
-    {
-     "s": "An irregular bedtime helps people sleep better.",
-     "v": false,
-     "e": "Acostarse a distintas horas empeora la calidad del sueño."
     }
    ],
    "oficial": true
@@ -2410,21 +2100,6 @@ window.ENG={
      "s": "Small changes in daily habits can improve people’s health.",
      "v": true,
      "e": "«Small changes in daily routines can make a big difference.» (frase oficial de la muestra)"
-    },
-    {
-     "s": "Drinking enough water is one of the healthy habits.",
-     "v": true,
-     "e": "«drinking enough water … are important»."
-    },
-    {
-     "s": "Only big changes can make people healthier.",
-     "v": false,
-     "e": "Los cambios pequeños también marcan la diferencia."
-    },
-    {
-     "s": "The body does not need time to rest.",
-     "v": false,
-     "e": "«the body needs time to rest»."
     }
    ]
   }
@@ -2435,70 +2110,120 @@ window.ENG={
    "tema": 1,
    "etiqueta": "Present simple",
    "modelo": "She usually starts work at seven.",
-   "chk": "ps"
+   "chk": "ps",
+   "forma": "Sujeto + verbo (+s con he/she/it) + hábito",
+   "niv": [
+    1,
+    2
+   ]
   },
   {
    "id": 2,
    "tema": 2,
    "etiqueta": "Present continuous",
    "modelo": "We are studying English at the moment.",
-   "chk": "pc"
+   "chk": "pc",
+   "forma": "am / is / are + verbo-ing",
+   "niv": [
+    1,
+    2
+   ]
   },
   {
    "id": 3,
    "tema": 2,
    "etiqueta": "Gerund / infinitive",
    "modelo": "I like working with patients.",
-   "chk": "gi"
+   "chk": "gi",
+   "forma": "like / love / enjoy + -ing · want / need + to + verbo",
+   "niv": [
+    1,
+    2
+   ]
   },
   {
    "id": 4,
    "tema": 3,
    "etiqueta": "Present perfect",
    "modelo": "I have just finished my work.",
-   "chk": "pp"
+   "chk": "pp",
+   "forma": "have / has + participio (+ just / already / ever / never)",
+   "niv": [
+    2,
+    3
+   ]
   },
   {
    "id": 5,
    "tema": 3,
    "etiqueta": "Past simple",
    "modelo": "The nurse started her break ten minutes ago.",
-   "chk": "pas"
+   "chk": "pas",
+   "forma": "Verbo en pasado + ago / yesterday / last…",
+   "niv": [
+    1,
+    2
+   ]
   },
   {
    "id": 6,
    "tema": 4,
    "etiqueta": "Comparative",
    "modelo": "This hospital is bigger than my clinic.",
-   "chk": "cmp"
+   "chk": "cmp",
+   "forma": "adj + -er  ·  more + adj  + than",
+   "niv": [
+    1,
+    2
+   ]
   },
   {
    "id": 7,
    "tema": 4,
    "etiqueta": "Superlative",
    "modelo": "This is the best hospital in the city.",
-   "chk": "sup"
+   "chk": "sup",
+   "forma": "the + adj-est  ·  the most + adj",
+   "niv": [
+    1,
+    2
+   ]
   },
   {
    "id": 8,
    "tema": 5,
-   "etiqueta": "Future (present continuous)",
+   "etiqueta": "Future (continuous)",
    "modelo": "We are visiting our friends next week.",
-   "chk": "fut"
+   "chk": "fut",
+   "forma": "am / is / are + verbo-ing + next week / tomorrow",
+   "niv": [
+    1,
+    2
+   ]
   },
   {
    "id": 9,
    "tema": 6,
    "etiqueta": "Article",
    "modelo": "She is a nurse in the hospital.",
-   "chk": "art"
+   "chk": "art",
+   "forma": "a / an / the + nombre",
+   "niv": [
+    1,
+    2
+   ]
   },
   {
    "id": 10,
    "tema": 7,
-   "etiqueta": "Modal (prohibition)",
+   "etiqueta": "Modal (prohibición)",
    "modelo": "You mustn’t use your phone here.",
-   "chk": "mod"
+   "chk": "mod",
+   "forma": "must / mustn’t / can / don’t have to + verbo",
+   "niv": [
+    1,
+    2
+   ]
   },
   {
    "id": 11,
@@ -2506,35 +2231,61 @@ window.ENG={
    "etiqueta": "Past continuous (+ past simple)",
    "modelo": "I was studying when you called me.",
    "chk": "pcn",
-   "alt": "We were working when the mailman knocked."
+   "forma": "was / were + verbo-ing + when + pasado simple",
+   "niv": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": 12,
    "tema": 9,
    "etiqueta": "Past perfect",
    "modelo": "The nurse had already left when I arrived.",
-   "chk": "ppf"
+   "chk": "ppf",
+   "forma": "had + participio (pasó antes que otro pasado)",
+   "niv": [
+    3,
+    4
+   ]
   },
   {
    "id": 13,
    "tema": 10,
    "etiqueta": "Conditional 1",
    "modelo": "If you study, you will pass the exam.",
-   "chk": "c1"
+   "chk": "c1",
+   "forma": "If + presente, will + verbo",
+   "niv": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": 14,
    "tema": 10,
    "etiqueta": "Conditional 2",
    "modelo": "If you studied, you would pass the exam.",
-   "chk": "c2"
+   "chk": "c2",
+   "forma": "If + pasado, would + verbo",
+   "niv": [
+    3,
+    4
+   ]
   },
   {
    "id": 15,
    "tema": 11,
    "etiqueta": "Order of adjectives",
    "modelo": "She wears a small blue surgical mask.",
-   "chk": "adj"
+   "chk": "adj",
+   "forma": "opinión · tamaño · edad · color · origen · material · propósito + nombre",
+   "niv": [
+    3,
+    4
+   ]
   },
   {
    "id": 16,
@@ -2542,21 +2293,37 @@ window.ENG={
    "etiqueta": "Relative clause",
    "modelo": "The nurse who helped me was very kind.",
    "chk": "rel",
-   "alt": "I am the person who will pass the exam."
+   "alt": "I am the person who will pass the exam.",
+   "forma": "nombre + who / which / whose / where + resto",
+   "niv": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": 17,
    "tema": 13,
    "etiqueta": "Reported speech",
    "modelo": "The doctor said that the patient was stable.",
-   "chk": "rep"
+   "chk": "rep",
+   "forma": "said (that) + un paso atrás",
+   "niv": [
+    3,
+    4
+   ]
   },
   {
    "id": 18,
    "tema": 14,
    "etiqueta": "Passive",
    "modelo": "The test was performed by the technician.",
-   "chk": "pas2"
+   "chk": "pas2",
+   "forma": "is / was / will be + participio",
+   "niv": [
+    3,
+    4
+   ]
   }
  ],
  "irregulares": [
@@ -2787,7 +2554,8 @@ window.ENG={
   "lectura": 1,
   "writing": 2,
   "acierto": 0.2,
-  "fallo": 0.05
+  "fallo": 0.05,
+  "pista": 0.05
  },
  "muestra": {
   "test": [
@@ -2835,5 +2603,21 @@ window.ENG={
   "reparto": "Test 6/10 · Short questions 4/10",
   "penalizacion": "+0,20 · −0,05 · 0",
   "modelos": "A o B"
+ },
+ "pistas": {
+  "1": "Pistas — simple: always, usually, often, sometimes, never, every day · continuous: now, at the moment, today, tonight, this week, «Look!». Trampa: en continuous siempre hace falta am/is/are.",
+  "2": "Regla G.P.S.: Gustos, Preposición, Sujeto → verbo + -ING. Lo demás lleva TO. Si una opción junta to + -ing, descártala. want NO es de gustos.",
+  "3": "Pistas — simple: yesterday, last week, ago, in 2020 · perfect: already, yet, just, ever, never, for, since. «ago» siempre = past simple. Tras did/didn’t va el verbo base.",
+  "4": "than → comparativo · the …est / the most … in… → superlativo. Corto: -er/-est. Largo: more/most. Nunca mezcles (more beautifuler ✘).",
+  "5": "¿Lo fija una organización (horario)? → simple. ¿Lo has organizado tú con alguien? → continuous. Palabras de futuro: tomorrow, next week, tonight, at 5:30.",
+  "6": "a/an dependen del SONIDO, no de la letra (an appointment, an hour, a university). the = el concreto, el identificado. Plural en general: sin artículo.",
+  "7": "mustn’t ≠ don’t have to. «Prohibido / regla / not allowed» → mustn’t. «Pero puedes si quieres / no es necesario» → don’t have to.",
+  "8": "Acción larga (was/were + -ing) + acción corta que la interrumpe (simple: knocked, went, arrived). Concordancia: We were working.",
+  "9": "had + participio: pasó ANTES de otro hecho del pasado. Siempre had (nunca «hads» ni «has»). Participio correcto: had taken, hadn’t set up.",
+  "10": "If + presente → will + verbo (1ª). If + pasado → would + verbo (2ª). Nunca «If you will need». Con I/he/she se usa were: If I were.",
+  "11": "Orden: opinión, tamaño, edad, forma, color, origen, material, propósito. La opinión va la primera y el propósito pegado al nombre. Mira a/an: «an ___ car» → el adjetivo con vocal va primero.",
+  "12": "who personas · which cosas · whose posesión (también cosas) · where lugar. Con comas, nunca «that».",
+  "13": "Siempre un pasito hacia atrás (is → was, will → would). tomorrow → the next day. Los pronombres se ajustan: «I» → he/she, «we» → they.",
+  "14": "Objeto delante + to be (mismo tiempo) + participio (+ by). Singular → was; plural → were. No olvides el participio: will be eaten, no will be eat."
  }
 };

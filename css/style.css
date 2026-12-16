@@ -83,3 +83,11 @@ table.t{width:100%;border-collapse:collapse;font-size:14.5px}table.t th,table.t 
 @media(max-width:640px){.w{padding:12px 12px 64px}.tabs{margin-inline:-12px;padding-inline:12px}.card{padding:14px}.qt{font-size:18px}.xbar{top:46px}.hist{grid-template-columns:90px 1fr 48px}}
 @media(max-width:640px){.xbar a{display:none}.xbar{gap:4px 10px}}
 @media print{.tabs,.xbar,#th{display:none}}
+/* paso a paso */
+.nav summary{cursor:pointer;font-weight:700;color:var(--acc)}.sg2{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;margin-top:10px}
+.sg2 button{min-height:38px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);font-weight:700;cursor:pointer;color:var(--mute)}
+.sg2 button.ans{border-color:var(--acc);background:var(--soft);color:var(--acc)}.sg2 button.ok{background:var(--ok);border-color:var(--ok);color:#fff}.sg2 button.no{background:var(--bad);border-color:var(--bad);color:#fff}.sg2 button.cor{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.sg2 button.cur{outline:3px solid var(--acc2);outline-offset:1px}.sg2 button.fl::after{content:"★";font-size:10px;color:var(--warn);margin-left:2px}
+.navrow{display:flex;justify-content:space-between;gap:10px;margin:4px 0 14px}.navrow .b{min-width:130px}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.opt.gone{opacity:.35;text-decoration:line-through}.m{color:var(--mute)}
+.hn+.hn{margin-top:6px}.vw small{font-weight:700;color:var(--bad)}
