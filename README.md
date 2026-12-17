@@ -29,3 +29,6 @@ En la configuración puedes elegir el orden de las preguntas (según el modelo /
 
 ## Carpeta `doc`
 Word de examen y corrección de cada modelo, hojas de respuestas OMR y recursos del docente. Ver `doc/README.md`.
+
+## Nivel «Oficial»
+En la configuración, el nivel **Oficial** carga la muestra oficial de los PDF del profesor tal cual (26 preguntas de test, 4 palabras, texto «A Healthy Lifestyle» y 3 frases de writing), sin contenido añadido. Los PDF aportados no incluyen ningún Modelo A/B ya hecho.

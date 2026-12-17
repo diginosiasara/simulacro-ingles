@@ -18,3 +18,9 @@ Material original aportado: guía de estudio, EXAM INFORMATION AND MOCK QUESTION
 
 ## hojas-respuestas/por-modelo/
 Una hoja por examen (Modelo A y B × Sencillo/Medio/Alto + Muestra oficial): `Hoja_<modelo>_en_blanco.pdf` (con título y Key Version marcada) y `Hoja_<modelo>_correccion.pdf` (con las respuestas correctas rellenas).
+
+## plantillas-correccion-A-B/
+Solo las plantillas de corrección del Modelo A y del Modelo B (nivel Medio): corrección completa (Word), corrección de la Parte 2 (Word) y hoja de respuestas corregida (PDF).
+
+## Aviso sobre «oficial»
+Los PDF del profesor solo contienen la muestra oficial (26 preguntas de test), el banco de 70 preguntas con claves y los textos de lectura; no traen un Modelo A/B ya compuesto. Los Modelos A y B de `modelos-A-B/` y `modelos-examen/` están compuestos por la app con preguntas del banco/guía (nivel Medio), no son oficiales. El nivel «Oficial» de la app carga solo la muestra oficial.
