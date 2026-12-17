@@ -1,0 +1,17 @@
+# Carpeta `doc` — recursos de docente
+
+## modelos-examen/
+Para cada modelo (A y B) y nivel (Sencillo, Medio, Alto) y para la Muestra oficial hay dos Word:
+- `*_examen.docx`: enunciados y opciones, sin soluciones (cabecera Nombre/Fecha/Ciclo/Módulo).
+- `*_correccion.docx`: plantilla de corrección con número de pregunta, enunciado, opciones, opción correcta (✔), explicación, tabla de aciertos/fallos/blancos y claves de la Parte 2.
+
+Puntuación test: +0,20 acierto, −0,05 fallo, 0 en blanco (6 puntos). Parte 2 (4 puntos): el reparto vocabulario 1 / lectura 1 / writing 2 es una suposición, no un dato oficial.
+Nivel Supremo: no tiene documento, porque depende de las preguntas que falle cada usuario.
+Los documentos coinciden con la app con **orden de opciones = Fiel** y **orden de preguntas = Según el modelo**.
+
+## hojas-respuestas/
+- `Hoja_respuestas_en_blanco.pdf` / `.svg`: hoja OMR (Key Version A–E, preguntas 1–50, opciones A–E) réplica de la muestra, para rellenar. El examen usa las filas 1–30.
+- `Plantillas_correccion_todas.pdf`: una hoja por modelo con las burbujas correctas rellenas, para superponer sobre la hoja del alumno.
+
+## recursos-docente/
+Material original aportado: guía de estudio, EXAM INFORMATION AND MOCK QUESTIONS, CF24 - TEXTS, VOCABULARIO EN ESPAÑOL (banco de 70 preguntas y claves), apéndice UAX08_01 Health English 2 y la imagen de la hoja de respuestas.

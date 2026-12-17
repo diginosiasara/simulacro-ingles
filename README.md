@@ -23,3 +23,9 @@ Pregunta a pregunta (Anterior / Siguiente, atajos ← → y A-D). Orden: 30 test
 Test 6 puntos: +0,20 / −0,05 / 0 en blanco. Preguntas cortas 4 puntos sin penalización (reparto no publicado: vocabulario 1 · lectura 1 · writing 2, editable en `pesos`, `data/ingles.js`).
 La guía dice que el examen real trae 6 frases de lectura; en ella solo hay 4 por texto (y 3 en la muestra oficial), así que el simulacro usa esas.
 El progreso se guarda en el navegador; Progreso → Exportar/Importar para llevarlo a otro equipo.
+
+## Orden de preguntas y opciones
+En la configuración puedes elegir el orden de las preguntas (según el modelo / mezclado) y la posición de la opción correcta (fiel al modelo / mezclada).
+
+## Carpeta `doc`
+Word de examen y corrección de cada modelo, hojas de respuestas OMR y recursos del docente. Ver `doc/README.md`.
