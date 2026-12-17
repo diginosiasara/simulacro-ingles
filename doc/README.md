@@ -15,3 +15,6 @@ Los documentos coinciden con la app con **orden de opciones = Fiel** y **orden d
 
 ## recursos-docente/
 Material original aportado: guía de estudio, EXAM INFORMATION AND MOCK QUESTIONS, CF24 - TEXTS, VOCABULARIO EN ESPAÑOL (banco de 70 preguntas y claves), apéndice UAX08_01 Health English 2 y la imagen de la hoja de respuestas.
+
+## hojas-respuestas/por-modelo/
+Una hoja por examen (Modelo A y B × Sencillo/Medio/Alto + Muestra oficial): `Hoja_<modelo>_en_blanco.pdf` (con título y Key Version marcada) y `Hoja_<modelo>_correccion.pdf` (con las respuestas correctas rellenas).
