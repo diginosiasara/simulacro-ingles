@@ -1520,338 +1520,450 @@ window.ENG={
   {
    "w": "Patient",
    "es": "paciente",
-   "d": "the person receiving medical care.",
-   "pool": "A"
+   "d": "the person receiving medical care",
+   "pool": "A",
+   "wpdf": "Patient",
+   "dpdf": "the person receiving medical care."
   },
   {
    "w": "Chart",
    "es": "historia clínica",
-   "d": "patient's medical records.",
-   "pool": "A"
+   "d": "patient’s medical records",
+   "pool": "A",
+   "wpdf": "Chart",
+   "dpdf": "patient's medical records."
   },
   {
-   "w": "Vitals (or vital signs)",
+   "w": "Vitals / vital signs",
    "es": "constantes vitales",
-   "d": "key measurements of body. function (temperature, pulse, blood pressure, etc.).",
-   "pool": "A"
+   "d": "key measurements of body function (temperature, pulse, blood pressure)",
+   "pool": "A",
+   "wpdf": "Vitals (or vital signs)",
+   "dpdf": "key measurements of body. function (temperature, pulse, blood pressure, etc.)."
   },
   {
    "w": "Ambulate",
    "es": "ayudar a caminar",
-   "d": "to assist a patient with walking.",
-   "pool": "A"
+   "d": "to assist a patient with walking",
+   "pool": "A",
+   "wpdf": "Ambulate",
+   "dpdf": "to assist a patient with walking."
   },
   {
    "w": "Hygiene",
    "es": "higiene",
-   "d": "practices to maintain cleanliness and health.",
-   "pool": "A"
+   "d": "practices to maintain cleanliness and health",
+   "pool": "A",
+   "wpdf": "Hygiene",
+   "dpdf": "practices to maintain cleanliness and health."
   },
   {
    "w": "Bathe",
    "es": "bañar, asear",
-   "d": "to wash a patient's body.",
-   "pool": "A"
+   "d": "to wash a patient’s body",
+   "pool": "A",
+   "wpdf": "Bathe",
+   "dpdf": "to wash a patient's body."
   },
   {
    "w": "Toilet",
    "es": "ayudar a ir al baño",
-   "d": "to assist a patient with using the bathroom.",
-   "pool": "A"
+   "d": "to assist a patient with using the bathroom",
+   "pool": "A",
+   "wpdf": "Toilet",
+   "dpdf": "to assist a patient with using the bathroom."
   },
   {
-   "w": "ADL (Activities of Daily Living)",
+   "w": "ADL",
    "es": "actividades de la vida diaria",
-   "d": "basic self-care tasks (bathing, dressing, etc.).",
-   "pool": "A"
+   "d": "Activities of Daily Living: basic self-care tasks (bathing, dressing…)",
+   "pool": "A",
+   "wpdf": "ADL (Activities of Daily Living)",
+   "dpdf": "basic self-care tasks (bathing, dressing, etc.)."
   },
   {
    "w": "Stethoscope",
    "es": "estetoscopio",
-   "d": "tool to listen to heart and lungs.",
-   "pool": "A"
+   "d": "tool to listen to heart and lungs",
+   "pool": "A",
+   "wpdf": "Stethoscope",
+   "dpdf": "tool to listen to heart and lungs."
   },
   {
    "w": "Bedpan",
    "es": "cuña",
-   "d": "portable toilet for bedridden patients.",
-   "pool": "A"
+   "d": "portable toilet for bedridden patients",
+   "pool": "A",
+   "wpdf": "Bedpan",
+   "dpdf": "portable toilet for bedridden patients."
   },
   {
    "w": "Wheelchair",
    "es": "silla de ruedas",
-   "d": "chair with wheels for patients with mobility issues.",
-   "pool": "A"
+   "d": "chair with wheels for patients with mobility issues",
+   "pool": "A",
+   "wpdf": "Wheelchair",
+   "dpdf": "chair with wheels for patients with mobility issues."
   },
   {
-   "w": "IV (Intravenous)",
+   "w": "IV (intravenous)",
    "es": "vía intravenosa",
-   "d": "a thin tube inserted into a vein to deliver fluids or medication.",
-   "pool": "A"
+   "d": "a thin tube inserted into a vein to deliver fluids or medication",
+   "pool": "A",
+   "wpdf": "IV (Intravenous)",
+   "dpdf": "a thin tube inserted into a vein to deliver fluids or medication."
   },
   {
    "w": "Pain",
    "es": "dolor",
-   "d": "Physical discomfort.",
-   "pool": "A"
+   "d": "physical discomfort",
+   "pool": "A",
+   "wpdf": "Pain",
+   "dpdf": "Physical discomfort."
   },
   {
    "w": "Hungry",
    "es": "hambriento",
-   "d": "Needing food.",
-   "pool": "A"
+   "d": "needing food",
+   "pool": "A",
+   "wpdf": "Hungry",
+   "dpdf": "Needing food."
   },
   {
    "w": "Thirsty",
    "es": "sediento",
-   "d": "Needing to drink.",
-   "pool": "A"
+   "d": "needing to drink",
+   "pool": "A",
+   "wpdf": "Thirsty",
+   "dpdf": "Needing to drink."
   },
   {
    "w": "Help",
    "es": "ayuda",
-   "d": "Request for assistance.",
-   "pool": "A"
+   "d": "request for assistance",
+   "pool": "A",
+   "wpdf": "Help",
+   "dpdf": "Request for assistance."
   },
   {
    "w": "Nausea",
    "es": "náuseas",
-   "d": "feeling like you might vomit.",
-   "pool": "A"
+   "d": "feeling like you might vomit",
+   "pool": "A",
+   "wpdf": "Nausea",
+   "dpdf": "feeling like you might vomit."
   },
   {
    "w": "Dizzy",
    "es": "mareado",
-   "d": "feeling lightheaded or unsteady.",
-   "pool": "A"
+   "d": "feeling lightheaded or unsteady",
+   "pool": "A",
+   "wpdf": "Dizzy",
+   "dpdf": "feeling lightheaded or unsteady."
   },
   {
    "w": "Fever",
    "es": "fiebre",
-   "d": "high body temperature.",
-   "pool": "A"
+   "d": "high body temperature",
+   "pool": "A",
+   "wpdf": "Fever",
+   "dpdf": "high body temperature."
   },
   {
    "w": "Rash",
    "es": "sarpullido",
-   "d": "an area of irritated or swollen skin.",
-   "pool": "A"
+   "d": "an area of irritated or swollen skin",
+   "pool": "A",
+   "wpdf": "Rash",
+   "dpdf": "an area of irritated or swollen skin."
   },
   {
    "w": "Medication",
    "es": "medicación",
-   "d": "a substance used to treat illness.",
-   "pool": "A"
+   "d": "a substance used to treat illness",
+   "pool": "A",
+   "wpdf": "Medication",
+   "dpdf": "a substance used to treat illness."
   },
   {
    "w": "Dosage",
    "es": "dosis",
-   "d": "the amount of medication to be taken at one time.",
-   "pool": "A"
+   "d": "the amount of medication to be taken at one time",
+   "pool": "A",
+   "wpdf": "Dosage",
+   "dpdf": "the amount of medication to be taken at one time."
   },
   {
    "w": "Pill",
    "es": "pastilla",
-   "d": "solid medication taken by mouth.",
-   "pool": "A"
+   "d": "solid medication taken by mouth",
+   "pool": "A",
+   "wpdf": "Pill",
+   "dpdf": "solid medication taken by mouth."
   },
   {
-   "w": "Side Effects",
+   "w": "Side effects",
    "es": "efectos secundarios",
-   "d": "unwanted reactions to medication.",
-   "pool": "A"
+   "d": "unwanted reactions to medication",
+   "pool": "A",
+   "wpdf": "Side Effects",
+   "dpdf": "unwanted reactions to medication."
   },
   {
-   "w": "Wound Care",
+   "w": "Wound care",
    "es": "cuidado de heridas",
-   "d": "cleaning and dressing an injury.",
-   "pool": "A"
+   "d": "cleaning and dressing an injury",
+   "pool": "A",
+   "wpdf": "Wound Care",
+   "dpdf": "cleaning and dressing an injury."
   },
   {
-   "w": "Blood Draw",
+   "w": "Blood draw",
    "es": "extracción de sangre",
-   "d": "taking a blood sample for testing.",
-   "pool": "A"
+   "d": "taking a blood sample for testing",
+   "pool": "A",
+   "wpdf": "Blood Draw",
+   "dpdf": "taking a blood sample for testing."
   },
   {
    "w": "Injections",
    "es": "inyecciones",
-   "d": "giving medicine with a needle.",
-   "pool": "A"
+   "d": "giving medicine with a needle",
+   "pool": "A",
+   "wpdf": "Injections",
+   "dpdf": "giving medicine with a needle."
   },
   {
-   "w": "CPR (Cardiopulmonary Resuscitation)",
+   "w": "CPR",
    "es": "RCP (reanimación)",
-   "d": "emergency technique to help someone whose heart has stopped.",
-   "pool": "A"
+   "d": "Cardiopulmonary Resuscitation: emergency technique to help someone whose heart has stopped",
+   "pool": "A",
+   "wpdf": "CPR (Cardiopulmonary Resuscitation)",
+   "dpdf": "emergency technique to help someone whose heart has stopped."
   },
   {
    "w": "Specimen",
    "es": "muestra",
-   "d": "a sample of biological material (blood, tissue, etc.) collected for analysis.",
-   "pool": "B"
+   "d": "a sample of biological material (blood, tissue…) collected for analysis",
+   "pool": "B",
+   "wpdf": "Specimen",
+   "dpdf": "a sample of biological material (blood, tissue, etc.) collected for analysis."
   },
   {
    "w": "Analyte",
    "es": "analito",
-   "d": "the specific substance (glucose, bacteria, etc.) being measured within the specimen.",
-   "pool": "B"
+   "d": "the specific substance being measured within the specimen",
+   "pool": "B",
+   "wpdf": "Analyte",
+   "dpdf": "the specific substance (glucose, bacteria, etc.) being measured within the specimen."
   },
   {
    "w": "Calibration",
    "es": "calibración",
-   "d": "adjusting a measuring device to ensure it aligns with a known standard.",
-   "pool": "B"
+   "d": "adjusting a measuring device to align with a known standard",
+   "pool": "B",
+   "wpdf": "Calibration",
+   "dpdf": "adjusting a measuring device to ensure it aligns with a known standard."
   },
   {
    "w": "Sensitivity",
    "es": "sensibilidad",
-   "d": "a test's ability to correctly identify those with a disease.",
-   "pool": "B"
+   "d": "a test’s ability to correctly identify those with a disease",
+   "pool": "B",
+   "wpdf": "Sensitivity",
+   "dpdf": "a test's ability to correctly identify those with a disease."
   },
   {
    "w": "Quality Control (QC)",
    "es": "control de calidad",
-   "d": "procedures utilizing samples with known values to verify the accuracy of a test.",
-   "pool": "B"
+   "d": "procedures using samples with known values to verify the accuracy of a test",
+   "pool": "B",
+   "wpdf": "Quality Control (QC)",
+   "dpdf": "procedures utilizing samples with known values to verify the accuracy of a test."
   },
   {
-   "w": "Positive Control",
+   "w": "Positive control",
    "es": "control positivo",
-   "d": "a QC sample known to contain the analyte, ensuring the test can detect it.",
-   "pool": "B"
+   "d": "QC sample known to contain the analyte",
+   "pool": "B",
+   "wpdf": "Positive Control",
+   "dpdf": "a QC sample known to contain the analyte, ensuring the test can detect it."
   },
   {
-   "w": "Negative Control",
+   "w": "Negative control",
    "es": "control negativo",
-   "d": "a QC sample known to lack the analyte, ensuring the test won't give false positives.",
-   "pool": "B"
+   "d": "QC sample known to lack the analyte (avoids false positives)",
+   "pool": "B",
+   "wpdf": "Negative Control",
+   "dpdf": "a QC sample known to lack the analyte, ensuring the test won't give false positives."
   },
   {
    "w": "Reagent",
    "es": "reactivo",
-   "d": "a substance used in an assay to cause a chemical reaction that helps detect the analyte.",
-   "pool": "B"
+   "d": "substance used in an assay to cause a chemical reaction that helps detect the analyte",
+   "pool": "B",
+   "wpdf": "Reagent",
+   "dpdf": "a substance used in an assay to cause a chemical reaction that helps detect the analyte."
   },
   {
-   "w": "Reference Range",
+   "w": "Reference range",
    "es": "rango de referencia",
-   "d": "the normal or expected value range for a particular analyte.",
-   "pool": "B"
+   "d": "the normal or expected value range for an analyte",
+   "pool": "B",
+   "wpdf": "Reference Range",
+   "dpdf": "the normal or expected value range for a particular analyte."
   },
   {
-   "w": "Quantitative Result",
+   "w": "Quantitative result",
    "es": "resultado cuantitativo",
-   "d": "a numerical measurement of the analyte (e.g., glucose at 100mg/dL).",
-   "pool": "B"
+   "d": "a numerical measurement (e.g. glucose at 100 mg/dL)",
+   "pool": "B",
+   "wpdf": "Quantitative Result",
+   "dpdf": "a numerical measurement of the analyte (e.g., glucose at 100mg/dL)."
   },
   {
-   "w": "Qualitative Result",
+   "w": "Qualitative result",
    "es": "resultado cualitativo",
-   "d": "descriptive, indicating the presence/absence of an analyte (e.g., «positive» for pregnancy).",
-   "pool": "B"
+   "d": "descriptive: presence/absence of an analyte (e.g. “positive”)",
+   "pool": "B",
+   "wpdf": "Qualitative Result",
+   "dpdf": "descriptive, indicating the presence/absence of an analyte (e.g., «positive» for pregnancy)."
   },
   {
-   "w": "Confirmatory Test",
+   "w": "Confirmatory test",
    "es": "prueba confirmatoria",
-   "d": "a more specific test performed after a positive initial screening to verify the result.",
-   "pool": "B"
+   "d": "a more specific test after a positive screening",
+   "pool": "B",
+   "wpdf": "Confirmatory Test",
+   "dpdf": "a more specific test performed after a positive initial screening to verify the result."
   },
   {
    "w": "Hemoglobin",
    "es": "hemoglobina",
-   "d": "the protein in red blood cells that carries oxygen.",
-   "pool": "B"
+   "d": "protein in red blood cells that carries oxygen",
+   "pool": "B",
+   "wpdf": "Hemoglobin",
+   "dpdf": "the protein in red blood cells that carries oxygen."
   },
   {
    "w": "Hematocrit",
    "es": "hematocrito",
-   "d": "percentage of blood volume made up of red blood cells.",
-   "pool": "B"
+   "d": "percentage of blood volume made up of red blood cells",
+   "pool": "B",
+   "wpdf": "Hematocrit",
+   "dpdf": "percentage of blood volume made up of red blood cells."
   },
   {
-   "w": "White Blood Cells (WBCs)",
+   "w": "White blood cells (WBCs)",
    "es": "glóbulos blancos",
-   "d": "cells of the immune system, including various types with specific functions.",
-   "pool": "B"
+   "d": "cells of the immune system",
+   "pool": "B",
+   "wpdf": "White Blood Cells (WBCs)",
+   "dpdf": "cells of the immune system, including various types with specific functions."
   },
   {
    "w": "Platelets",
    "es": "plaquetas",
-   "d": "cell fragments involved in blood clotting.",
-   "pool": "B"
+   "d": "cell fragments involved in blood clotting",
+   "pool": "B",
+   "wpdf": "Platelets",
+   "dpdf": "cell fragments involved in blood clotting."
   },
   {
    "w": "Culture",
    "es": "cultivo",
-   "d": "the process of growing microorganisms in a controlled laboratory environment.",
-   "pool": "B"
+   "d": "growing microorganisms in a controlled laboratory",
+   "pool": "B",
+   "wpdf": "Culture",
+   "dpdf": "the process of growing microorganisms in a controlled laboratory environment."
   },
   {
    "w": "Bacteria",
    "es": "bacterias",
-   "d": "single-celled organisms, some of which can cause infections.",
-   "pool": "B"
+   "d": "single-celled organisms, some cause infections",
+   "pool": "B",
+   "wpdf": "Bacteria",
+   "dpdf": "single-celled organisms, some of which can cause infections."
   },
   {
    "w": "Viruses",
    "es": "virus",
-   "d": "microscopic parasites that require host cells to reproduce; causes of many illnesses.",
-   "pool": "B"
+   "d": "microscopic parasites that need host cells to reproduce",
+   "pool": "B",
+   "wpdf": "Viruses",
+   "dpdf": "microscopic parasites that require host cells to reproduce; causes of many illnesses."
   },
   {
-   "w": "Antibiotic Susceptibility Testing",
+   "w": "Antibiotic susceptibility testing",
    "es": "antibiograma",
-   "d": "determines which antibiotics are effective against a specific bacterial infection.",
-   "pool": "B"
+   "d": "determines which antibiotics work against a bacterial infection",
+   "pool": "B",
+   "wpdf": "Antibiotic Susceptibility Testing",
+   "dpdf": "determines which antibiotics are effective against a specific bacterial infection."
   },
   {
    "w": "Histology",
    "es": "histología",
-   "d": "the study of the structure and composition of tissues.",
-   "pool": "B"
+   "d": "study of the structure and composition of tissues",
+   "pool": "B",
+   "wpdf": "Histology",
+   "dpdf": "the study of the structure and composition of tissues."
   },
   {
    "w": "Cytology",
    "es": "citología",
-   "d": "the study of individual cell structure and function.",
-   "pool": "B"
+   "d": "study of individual cell structure and function",
+   "pool": "B",
+   "wpdf": "Cytology",
+   "dpdf": "the study of individual cell structure and function."
   },
   {
    "w": "Biopsy",
    "es": "biopsia",
-   "d": "the removal of a small sample of tissue for diagnostic examination.",
-   "pool": "B"
+   "d": "removal of a small tissue sample for diagnostic examination",
+   "pool": "B",
+   "wpdf": "Biopsy",
+   "dpdf": "the removal of a small sample of tissue for diagnostic examination."
   },
   {
    "w": "Staining",
    "es": "tinción",
-   "d": "applying colorful dyes to highlight specific cellular components for better visualization under a microscope.",
-   "pool": "B"
+   "d": "applying coloured dyes to see cell parts under a microscope",
+   "pool": "B",
+   "wpdf": "Staining",
+   "dpdf": "applying colorful dyes to highlight specific cellular components for better visualization under a microscope."
   },
   {
    "w": "Electrolytes",
    "es": "electrolitos",
-   "d": "essential minerals in the body that carry electrical charges (sodium, potassium, chloride, etc.).",
-   "pool": "B"
+   "d": "essential minerals that carry electrical charges (sodium, potassium…)",
+   "pool": "B",
+   "wpdf": "Electrolytes",
+   "dpdf": "essential minerals in the body that carry electrical charges (sodium, potassium, chloride, etc.)."
   },
   {
    "w": "Enzymes",
    "es": "enzimas",
-   "d": "proteins that speed up specific chemical reactions in the body.",
-   "pool": "B"
+   "d": "proteins that speed up chemical reactions in the body",
+   "pool": "B",
+   "wpdf": "Enzymes",
+   "dpdf": "proteins that speed up specific chemical reactions in the body."
   },
   {
    "w": "Hormones",
    "es": "hormonas",
-   "d": "chemical messengers secreted by glands, regulating various bodily functions.",
-   "pool": "B"
+   "d": "chemical messengers secreted by glands",
+   "pool": "B",
+   "wpdf": "Hormones",
+   "dpdf": "chemical messengers secreted by glands, regulating various bodily functions."
   },
   {
    "w": "Antibodies",
    "es": "anticuerpos",
-   "d": "immune proteins that recognize and bind to specific foreign substances (antigens).",
-   "pool": "B"
+   "d": "immune proteins that bind to specific foreign substances (antigens)",
+   "pool": "B",
+   "wpdf": "Antibodies",
+   "dpdf": "immune proteins that recognize and bind to specific foreign substances (antigens)."
   },
   {
    "w": "Colleague",

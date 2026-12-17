@@ -3,7 +3,7 @@ Abre `index.html` con doble clic (sin servidor ni instalación).
 
 ## Fuentes (nada inventado)
 - **Guía de estudio** (.docx): 70 preguntas, traducciones del vocabulario, 5 textos con sus frases True/False, 18 frases modelo de writing, verbos irregulares.
-- **Appendix Health and Healthcare · English 2** (PDF): las definiciones del vocabulario son las de este glosario, palabra por palabra (la guía las traía resumidas).
+- **Appendix Health and Healthcare · English 2** (PDF): el examen usa las definiciones resumidas de la guía, igual que la muestra oficial; el texto completo del PDF aparece en Repaso → Glosario.
 - **Zip de preparación**: muestra oficial (26 preguntas, 4 palabras, «A Healthy Lifestyle», 3 frases), textos oficiales CF24, reparto de puntos y hoja de respuestas.
 Las 70 preguntas de la guía coinciden con el banco oficial del PDF (enunciados, opciones y claves).
 Las explicaciones de cada respuesta son de este simulacro, derivadas de las reglas de la guía.
